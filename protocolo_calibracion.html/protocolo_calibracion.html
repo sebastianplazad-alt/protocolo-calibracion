@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Procedimiento de Encendido y Calibración - pH-metro ADWA AD1030</title>
+<style>
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f9fafb;
+    color: #222;
+    margin: 0;
+    padding: 0;
+  }
+  header {
+    background: #b3261e;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 60px;
+  }
+  header .logo-box {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 6px 12px;
+    border-radius: 8px;
+  }
+  header img {
+    height: 90px;
+    display: block;
+  }
+  main {
+    max-width: 850px;
+    margin: 30px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  }
+  h1, h2 {
+    color: #b3261e;
+  }
+  h1 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    text-align: center;
+  }
+  h2 {
+    border-left: 5px solid #b3261e;
+    padding-left: 8px;
+    margin-top: 28px;
+  }
+  p, li {
+    line-height: 1.6;
+    font-size: 16px;
+  }
+  ul, ol {
+    margin-left: 20px;
+  }
+  .note {
+    background: #fdeceb;
+    border-left: 4px solid #b3261e;
+    padding: 10px 14px;
+    border-radius: 6px;
+    margin-top: 8px;
+  }
+  .step {
+    margin-top: 16px;
+  }
+  table.ph-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 10px 0;
+    border: 1px solid #e5e7eb;
+  }
+  .ph-table th, .ph-table td {
+    border: 1px solid #e5e7eb;
+    padding: 8px;
+    text-align: center;
+  }
+  .ph-table thead th {
+    background: #fdeceb;
+    color: #b3261e;
+  }
+  .ph-table caption {
+    caption-side: top;
+    text-align: left;
+    font-weight: 600;
+    color: #b3261e;
+    margin-bottom: 6px;
+  }
+  footer {
+    text-align: center;
+    font-size: 13px;
+    color: #666;
+    margin-top: 30px;
+  }
+</style>
+</head>
+<body>
+
+  <header>
+    <div class="logo-box">
+      <img src="./assets/logo_pucv.png" alt="Logo PUCV">
+    </div>
+    <div class="logo-box">
+      <img src="./assets/logo_eiq.png" alt="Logo Escuela de Ingeniería Química">
+    </div>
+  </header>
+
+  <main>
+    <h1>Procedimiento de Encendido y Calibración</h1>
+    <p style="text-align:center;">Equipo: <strong>pH-metro de mesa ADWA AD1030</strong></p>
+
+    <section>
+      <h2>1. Encendido del equipo</h2>
+      <ol>
+        <li>Coloque el pH-metro sobre una superficie estable y conecte el <strong>electrodo de pH</strong> y la <strong>sonda de temperatura</strong>.</li>
+        <li>Presione el botón <strong>ON/OFF</strong> para encender el equipo.</li>
+        <li>Verifique que la pantalla LCD muestre <strong>pH/mV</strong> y <strong>temperatura</strong> de forma simultánea.</li>
+        <li>Asegúrese de que el modo de medición esté configurado en <strong>pH</strong>.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>2. Calibración del equipo</h2>
+      <div class="note">
+        <p>La calibración se realiza en <strong>tres puntos</strong>: buffers de <strong>pH 7.01</strong>, <strong>pH 4.01</strong> y <strong>pH 10.01</strong>. Recomendado al inicio de cada jornada.</p>
+      </div>
+
+      <p><strong>Antes de iniciar:</strong></p>
+      <ul>
+        <li>Use <strong>soluciones buffer frescas</strong> a temperatura ambiente (~25 °C).</li>
+        <li><strong>Enjuague la punta del electrodo</strong> con agua destilada antes y después de cada buffer.</li>
+        <li>Seque suavemente con papel absorbente sin frotar.</li>
+      </ul>
+
+      <div class="step">
+        <h3>Paso 1: Calibración con buffer pH 7.01</h3>
+        <ol>
+          <li>Coloque el electrodo y la sonda en el buffer <strong>pH 7.01</strong>.</li>
+          <li>Presione <strong>CAL</strong> para iniciar la calibración.</li>
+          <li>Espere la estabilidad (ícono de reloj o lectura constante).</li>
+          <li>Confirme con <strong>CFM</strong> cuando el valor coincida con el buffer.</li>
+        </ol>
+      </div>
+
+      <div class="step">
+        <h3>Paso 2: Calibración con buffer pH 4.01</h3>
+        <ol>
+          <li><strong>Enjuague</strong> la punta del electrodo con agua destilada y séquela.</li>
+          <li>Introduzca el electrodo en el buffer <strong>pH 4.01</strong>.</li>
+          <li>Espere estabilidad y confirme con <strong>CFM</strong>.</li>
+        </ol>
+      </div>
+
+      <div class="step">
+        <h3>Paso 3: Calibración con buffer pH 10.01</h3>
+        <ol>
+          <li><strong>Enjuague nuevamente</strong> el electrodo con agua destilada y séquelo suavemente.</li>
+          <li>Coloque el electrodo en el buffer <strong>pH 10.01</strong>.</li>
+          <li>Espere estabilidad y confirme con <strong>CFM</strong> para finalizar la calibración.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section>
+      <h2>2.1 Tabla de corrección de temperatura – Buffer pH 7.01 (AD70007)</h2>
+      <p class="note">Exactitud indicada por el fabricante: <strong>±0.01 pH @ 25°C</strong>. Use estos valores si calibra a temperaturas distintas de 25°C.</p>
+      <table class="ph-table">
+        <thead>
+          <tr><th>°C</th><th>°F</th><th>pH</th><th>°C</th><th>°F</th><th>pH</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>0</td><td>32</td><td>7.13</td><td>50</td><td>122</td><td>6.98</td></tr>
+          <tr><td>5</td><td>41</td><td>7.10</td><td>55</td><td>131</td><td>6.98</td></tr>
+          <tr><td>10</td><td>50</td><td>7.07</td><td>60</td><td>140</td><td>6.98</td></tr>
+          <tr><td>15</td><td>59</td><td>7.05</td><td>65</td><td>149</td><td>6.99</td></tr>
+          <tr><td>20</td><td>68</td><td>7.03</td><td>70</td><td>158</td><td>6.99</td></tr>
+          <tr><td>25</td><td>77</td><td>7.01</td><td>75</td><td>167</td><td>7.00</td></tr>
+          <tr><td>30</td><td>86</td><td>7.00</td><td>80</td><td>176</td><td>7.01</td></tr>
+          <tr><td>35</td><td>95</td><td>6.99</td><td>85</td><td>185</td><td>7.02</td></tr>
+          <tr><td>40</td><td>104</td><td>6.98</td><td>90</td><td>194</td><td>7.03</td></tr>
+          <tr><td>45</td><td>113</td><td>6.98</td><td>95</td><td>203</td><td>7.04</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>3. Finalización</h2>
+      <ul>
+        <li>Enjuague el electrodo con <strong>agua destilada</strong> y guárdelo en su <strong>solución de almacenamiento</strong>.</li>
+        <li>Verifique que la pendiente y offset sean adecuados (pendiente entre 95–105%).</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Pontificia Universidad Católica de Valparaíso – Escuela de Ingeniería Química<br>Protocolo simplificado de calibración · ADWA AD1030 · Versión 1.2</p>
+  </footer>
+
+</body>
+</html>
